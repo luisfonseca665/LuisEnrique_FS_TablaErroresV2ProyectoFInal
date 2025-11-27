@@ -1,0 +1,9 @@
+package ;
+public class {
+private Double $numero=1.0+1.9;
+public char uno(String letra){
+int valor = letras.length();
+return66;}
+public int lala(String int, int ola){
+return 2}
+int #numero = '2';
